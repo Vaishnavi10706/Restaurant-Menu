@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Online FoodShop</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header id="header">
+    <h1 id="top">Online</h1>
+    <h1 id="top1">FoodShop</h1><hr>
+  </header>
+  <nav id="navbar">
+    <img src="images/logo.png" alt="logo">
+    <ul id="navcontent">
+      <li><a href="#Home">Home</a></li>
+      <li><a href="#About">About</a></li>
+      <li><a href="#Menu">Menu</a></li>
+      <li><a href="#ContactUs">Contact Us</a></li>
+    </ul>
+  </nav>
+  <div id="container1">
+    <div id="heading">
+      <h2>Welcome to Online FoodShop</h2>
+    </div>
+    <a href="#Menu"><button class="btn">ORDER NOW</button></a>
+    <div id="container2">
+      <div id="price">
+        <a href="#Menu"><button class="btn">Prices</button></a>
+      </div>
+      <div id="specials">
+        <a href="#Specials"><button class="btn">Specials</button></a>
+      </div>
+    </div>
+  </div>
+  <hr>
+  <div class="About-container">
+    <h1 id="About">About Us</h1><br>
+    <p>Our <span><b>Online FoodShop</b></span> is not just a restaurant - it's an experience .<span> In our Online FoodShop , we believe that food is more than just nourishment , Rather , it's a celebration of flavors , cultures and togetherness.</span><span> Furthermore , our menu is thoughtfully curated to diverse tastes , offering a perfect blend of Traditional Indian delicacies and contemporary favorites.</span><span> As a result , every bite reflects our commitment to quality and culinary excellence.</span></p>
+  </div>
+  <hr>
+  <h1 id="featureProduct">Featured Products</h1>
+  <hr>
+  <div class="special-container">
+    <h1 id="Specials">Specials</h1>
+    <div class="special-slider" id="specikal-slider">
+      <div id="food-card1" ><b>Margherita Pizza</b></div>
+      <div id="food-card2"><b>Dal Makhani</b></div>
+      <div id="food-card3"><b>Moong dal Halwa</b></div>
+      <div id="food-card4"><b>Cappuccino</b></div>
+      <div id="food-card5"><b>Paneer Dumpling</b></div>
+      <div id="food-card6"><b>Cheese corn Pasta</b></div>
+    </div>
+  </div>
+  <hr>
+  <div class="menu">
+  <h1 id="Menu">Menu</h1>
+  <div class="category" onclick="toggleMenu('chinese-table')">Chinese</div>
+    <table class="food-table" id="chinese-table">
+      <thead>
+        <tr>
+          <th>Item</th>
+          <th>Description</th>
+          <th>Price (₹)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Veg Manchurian</td>
+          <td>Fried veggie balls in soya sauce</td>
+          <td>₹180</td>
+        </tr>
+        <tr>
+          <td>Veg Chowmine</td>
+          <td>Stir-fried Chowmine with veggies</td>
+          <td>₹150</td>
+        </tr>
+        <tr>
+          <td>Veg Paneer Chowmine</td>
+          <td>Stir-fried Chowmine with paneer and veggies</td>
+          <td>₹170</td>
+        </tr>
+        <tr>
+          <td>Spring Rolls</td>
+          <td>Crispy golden rolls filled with flavorful veggies and spices.</td>
+          <td>₹180</td>
+        </tr>
+        <tr>
+          <td>Veg Fried Rice</td>
+          <td>Rice Stir-fried with fresh veggie and spices.</td>
+          <td>₹200</td>
+        </tr>
+        <tr>
+          <td>Dumpling</td>
+          <td>A small dough filled that is boiled</td>
+          <td>₹100</td>
+        </tr>
+        <tr>
+          <td>Paneer Dumpling</td>
+          <td>A small dough filled with paneer that is boiled</td>
+          <td>₹120</td>
+        </tr>
+      </tbody>
+    </table>
+  <div class="category" onclick="toggleMenu('continental-table')">Continental</div>
+    <table class="food-table" id="continental-table">
+      <thead>
+        <tr>
+          <th>Item</th>
+          <th>Description</th>
+          <th>Price (₹)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Cheese Corn Pasta</td>
+          <td>Creamy white souce pasta</td>
+          <td>₹120</td>
+        </tr>
+        <tr>
+          <td>Red Souce Pasta</td>
+          <td>Tomato and spicy red pasta</td>
+          <td>₹100</td>
+        </tr>
+        <tr>
+          <td>Grilled Sandwich</td>
+          <td>Cheese and veggie grilled to perfection</td>
+          <td>₹80</td>
+        </tr>
+        <tr>
+          <td>Paneer Grilled Sandwich</td>
+          <td>Paneer , Cheese and veggie grilled to perfection</td>
+          <td>₹100</td>
+        </tr>
+        <tr>
+          <td>Tomato Soup</td>
+          <td>A flavorful soup primarily made with tomatoes.</td>
+          <td>₹100</td>
+        </tr>
+        <tr>
+          <td>Paneer Taco</td>
+          <td>Soft taco filled with spicy grilled paneer and fresh veggies</td>
+          <td>₹150</td>
+        </tr>
+        <tr>
+          <td>Small Margherita Pizza</td>
+          <td>Classic cheese pizza with fresh basil</td>
+          <td>₹100</td>
+        </tr>
+        <tr>
+          <td>Medium Margherita Pizza</td>
+          <td>Classic cheese pizza with fresh basil</td>
+          <td>₹140</td>
+        </tr>
+        <tr>
+          <td>Large Margherita Pizza</td>
+          <td>Classic cheese pizza with fresh basil</td>
+          <td>₹180</td>
+        </tr>
+      </tbody>
+    </table>
+  <div class="category" onclick="toggleMenu('indian-table')">Indian</div>
+    <table class="food-table" id="indian-table">
+      <thead>
+        <tr>
+          <th>Item</th>
+          <th>Description</th>
+          <th>Price (₹)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Plain Rice</td>
+          <td>Steamed rice served as a light , fluffy base </td>
+          <td>₹120</td>
+        </tr>
+        <tr>
+          <td>Jeera Rice</td>
+          <td>Fragrant rice cooked with cumin seeds </td>
+          <td>₹140</td>
+        </tr>
+        <tr>
+          <td>Veg Baryani</td>
+          <td>A mixed rice which contain different veggies</td>
+          <td>₹120</td>
+        </tr>
+        <tr>
+          <td>Yellow Curry</td>
+          <td>A Creamy milky spiced curry for rich golden flavour</td>
+          <td>₹140</td>
+        </tr>
+        <tr>
+          <td>Dal Makhani</td>
+          <td>A dal contains whole black lentils and red kidney beans with spices, butter, cream</td>
+          <td>₹150</td>
+        </tr>
+        <tr>
+          <td>Roti</td>
+          <td>Soft and round Indian flat bread</td>
+          <td>₹15</td>
+        </tr>
+        <tr>
+          <td>Butter Roti</td>
+          <td>Soft and round wheat flat bread brushed with melted butter</td>
+          <td>₹20</td>
+        </tr>
+        <tr>
+          <td>Naan</td>
+          <td>A leavened, over-baked, traditionally cooked in a tandoor</td>
+          <td>₹40</td>
+        </tr>
+        <tr>
+          <td>Paneer Butter Masala</td>
+          <td>Rich paneer in Creamy tomato gravy</td>
+          <td>₹170</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="category" onclick="toggleMenu('drink-table')">Drinks</div>
+    <table class="food-table" id="drink-table">
+      <thead>
+        <tr>
+          <th>Item</th>
+          <th>Description</th>
+          <th>Price (₹)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Masala Tea</td>
+          <td>Classic Masala Chai (Tea)</td>
+          <td>₹30</td>
+        </tr>
+        <tr>
+          <td>Green Tea</td>
+          <td>Light, fresh and naturally soothing Tea</td>
+          <td>₹35</td>
+        </tr>
+        <tr>
+          <td>Herbal Tea</td>
+          <td>Sip the healing power of nature.</td>
+          <td>₹35</td>
+        </tr>
+        <tr>
+          <td>Espresso</td>
+          <td>A shot of bold coffee perfection.</td>
+          <td>₹50</td>
+        </tr>
+        <tr>
+          <td>Cappuccino</td>
+          <td>Italian Classic crafted Coffee</td>
+          <td>₹50</td>
+        </tr>
+        <tr>
+          <td>Americano</td>
+          <td>An Espresso based coffee that is diluted with hot water</td>
+          <td>₹60</td>
+        </tr>
+        <tr>
+          <td>Flat white coffee</td>
+          <td>An Espresso based coffee made with steamed milk</td>
+          <td>₹60</td>
+        </tr>
+        <tr>
+          <td>Mango Juice</td>
+          <td>A refreshing and flavorful beverage made up of pulp of ripe mango.</td>
+          <td>₹60</td>
+        </tr>
+        <tr>
+          <td>Watermelon Juice</td>
+          <td>A refreshing , sweet and hydrating beverage</td>
+          <td>₹60</td>
+        </tr>
+        <tr>
+          <td>Mixed Juice</td>
+          <td>A refreshing beverage created by varities of flavour.</td>
+          <td>₹60</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="category" onclick="toggleMenu('desert-table')">Desert</div>
+    <table class="food-table" id="desert-table">
+      <thead>
+        <tr>
+          <th>Item</th>
+          <th>Description</th>
+          <th>Price (₹)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Moong Dal Halwa with ghee</td>
+          <td>A halwa made with moong dal with ghee</td>
+          <td>₹80</td>
+        </tr>
+        <tr>
+          <td>Gajar Halwa</td>
+          <td>A traditional indian desert made from grated carrot</td>
+          <td>₹70</td>
+        </tr>
+        <tr>
+          <td>Gulab Jamun</td>
+          <td>Soft, melt-in-the-mouth indian desert</td>
+          <td>₹35</td>
+        </tr>
+        <tr>
+          <td>Rashogulla</td>
+          <td>A soft spongy indian sweet</td>
+          <td>₹35</td>
+        </tr>
+        <tr>
+          <td>Rasmalai</td>
+          <td>A rich and Creamy indian desert garnished with nuts</td>
+          <td>₹50</td>
+        </tr>
+        <tr>
+          <td>Vanila ice-cream</td>
+          <td>A Classic Creamy frozen desert flavoured with rich Vanila</td>
+          <td>₹70</td>
+        </tr>
+        <tr>
+          <td>Chocolate ice-cream</td>
+          <td>A Classic Creamy frozen desert flavoured with rich Chocolate</td>
+          <td>₹70</td>
+        </tr>
+        <tr>
+          <td>Strawberry ice-cream</td>
+          <td>A Classic Creamy frozen desert flavoured with rich real Strawberry</td>
+          <td>₹70</td>
+        </tr>
+        <tr>
+          <td>Oreo ice-cream</td>
+          <td>A Classic Creamy frozen desert flavoured with chunks of oreos</td>
+          <td>₹80</td>
+        </tr>
+        <tr>
+          <td>Pista badam ice-cream</td>
+          <td>A Creamy nutty delight infused with rich flavour almonds and pistachios</td>
+          <td>₹75</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <hr>
+  <div id="ContactUs" class="contact-container">
+    <h2>Contact Us</h2>
+    <p class="intro">
+      We would love to speak with you.Feel free to reach out using the below details.
+    </p>
+    <div class="contact-content">
+      <div class="contact-form">
+        <h3><b>Query</b></h3>
+        <input type="text" name="name" placeholder="Your Name"/>
+        <input type="email" name="email" placeholder="Your Email"/>
+        <input type="tel" name="phone" placeholder="Phone Number"/>
+        <textarea row="4" type="text" name="message" placeholder="Message"></textarea>
+        <button type="submit">Send</button>
+      </div>
+      <div class="contact-info">
+        <h3>Get in Touch</h3>
+        <p><strong>Website:</strong> WWW.OnlineFoodShop.com</p>
+        <p><strong>Email:</strong> onlinefoodshop@gmail.com</p>
+        <p><strong>Phone no:</strong> 12345xxxxx</p>
+      </div>
+    </div>
+  </div>
+  <footer>
+    <div class="copyright">
+      © 2025 www.onlinefoodshop.com. All rights reserved.
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
